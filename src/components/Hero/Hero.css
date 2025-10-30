@@ -1,0 +1,158 @@
+/* Base Styles (For Larger Screens) */
+.hero {
+    height: 100vh;
+    background: linear-gradient(180deg, #fde1ff, #e1ffea22 60%);
+    display: flex;
+}
+
+.hero-left {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+    padding-left: 180px;
+    line-height: 1.1;
+}
+
+.hero-left h2 {
+    color: #090909;
+    font-size: 26px;
+    font-weight: 600;
+}
+
+.hero-left p {
+    color: #171717;
+    font-size: 100px;
+    font-weight: 700;
+}
+
+.hero-hand-icon {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.hero-hand-icon img {
+    width: 105px;
+}
+
+.hero-latest-btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    width: 310px;
+    height: 70px;
+    border-radius: 75px;
+    margin-top: 30px;
+    background: #ff4141;
+    color: white;
+    font-size: 22px;
+    font-weight: 500;
+}
+
+.hero-right {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Media Query for Screen Width <= 1024px */
+@media (max-width: 1024px) {
+    .hero {
+        flex-direction: column; /* Stack hero-left and hero-right */
+        height: auto;
+    }
+
+    .hero-left {
+        padding-left: 100px; /* Adjust padding */
+        gap: 15px;
+    }
+
+    .hero-left h2 {
+        font-size: 22px; /* Reduce heading size */
+    }
+
+    .hero-left p {
+        font-size: 80px; /* Reduce paragraph font size */
+    }
+
+    .hero-hand-icon img {
+        width: 90px; /* Adjust hand icon size */
+    }
+
+    .hero-latest-btn {
+        width: 270px; /* Adjust button width */
+        height: 60px; /* Adjust button height */
+        font-size: 20px; /* Adjust font size */
+    }
+}
+
+/* Media Query for Screen Width <= 768px */
+@media (max-width: 768px) {
+    .hero-left {
+        padding-left: 50px; /* Reduce padding further */
+        gap: 15px;
+    }
+
+    .hero-left h2 {
+        font-size: 20px; /* Smaller heading size */
+    }
+
+    .hero-left p {
+        font-size: 60px; /* Smaller paragraph font size */
+    }
+
+    .hero-hand-icon img {
+        width: 70px; /* Further reduce icon size */
+    }
+
+    .hero-latest-btn {
+        width: 220px; /* Adjust button width */
+        height: 50px; /* Adjust button height */
+        font-size: 18px; /* Adjust font size */
+    }
+}
+
+/* Media Query for Screen Width <= 460px */
+@media (max-width: 460px) {
+    .hero {
+        padding: 20px; /* Add padding for smaller screens */
+        flex-direction: column;
+    }
+
+    .hero-left {
+        padding-left: 20px; /* Minimize padding */
+        text-align: center; /* Center align text */
+        gap: 10px;
+    }
+
+    .hero-left h2 {
+        font-size: 18px; /* Smallest heading size */
+    }
+
+    .hero-left p {
+        font-size: 40px; /* Smallest paragraph font size */
+    }
+
+    .hero-hand-icon {
+        justify-content: center; /* Center align icons */
+        gap: 10px; /* Reduce gap */
+    }
+
+    .hero-hand-icon img {
+        width: 50px; /* Smallest icon size */
+    }
+
+    .hero-latest-btn {
+        width: 180px; /* Narrower button */
+        height: 45px; /* Smaller button height */
+        font-size: 16px; /* Smaller font size */
+    }
+
+    .hero-right {
+        display: none; /* Hide hero-right on smallest screens for simplicity */
+    }
+}

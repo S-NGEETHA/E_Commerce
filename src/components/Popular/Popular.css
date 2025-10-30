@@ -1,0 +1,79 @@
+.popular {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    height: auto; /* Adjust height for flexibility */
+    padding: 20px; /* Add padding for smaller screens */
+}
+
+.popular h1 {
+    color: #171717;
+    font-size: 50px;
+    font-weight: 600;
+    text-align: center; /* Center align text for smaller screens */
+}
+
+.popular hr {
+    width: 200px;
+    height: 6px;
+    border-radius: 10px;
+    background: #252525;
+}
+
+.popular-item {
+    margin-top: 50px;
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap; /* Enable wrapping for smaller screens */
+    justify-content: center; /* Center items when wrapping */
+}
+
+/* Media Query for Screen Width <= 1024px */
+@media (max-width: 1024px) {
+    .popular h1 {
+        font-size: 45px; /* Slightly reduce font size */
+    }
+
+    .popular hr {
+        width: 180px; /* Adjust hr width */
+        height: 5px;
+    }
+
+    .popular-item {
+        gap: 25px; /* Reduce gap for items */
+    }
+}
+
+/* Media Query for Screen Width <= 768px */
+@media (max-width: 768px) {
+    .popular h1 {
+        font-size: 40px; /* Further reduce font size */
+    }
+
+    .popular hr {
+        width: 160px; /* Adjust hr width for tablets */
+    }
+
+    .popular-item {
+        gap: 20px; /* Reduce gap further for smaller screens */
+    }
+}
+
+/* Media Query for Screen Width <= 460px */
+@media (max-width: 460px) {
+    .popular h1 {
+        font-size: 32px; /* Reduce font size for small screens */
+    }
+
+    .popular hr {
+        width: 120px; /* Adjust hr width for mobile screens */
+        height: 4px;
+    }
+
+    .popular-item {
+        flex-direction: column; /* Stack items vertically on small screens */
+        gap: 15px; /* Reduce gap for better spacing */
+        margin-top: 30px; /* Adjust margin for better spacing */
+    }
+}

@@ -1,0 +1,157 @@
+/* Base Styles (For Larger Screens) */
+.newsletter {
+    width: 65%;
+    height: 40vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin: auto;
+    padding: 0px 140px;
+    margin-bottom: 150px;
+    background: linear-gradient(180deg, #fde1ff, #e1ffea22 60%);
+    gap: 30px;
+}
+
+.newsletter h1 {
+    color: #454545;
+    font-size: 55px;
+    font-weight: 600;
+}
+
+.newsletter p {
+    color: #454545;
+    font-size: 20px;
+}
+
+.newsletter div {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: white;
+    width: 730px;
+    height: 70px;
+    border-radius: 80px;
+    border: 1px solid #e3e3e3;
+}
+
+.newsletter input {
+    width: 500px;
+    margin-left: 30px;
+    border: none;
+    outline: none;
+    color: #616161;
+    font-family: Poppins;
+    font-size: 16px;
+}
+
+.newsletter div button {
+    width: 210px;
+    height: 70px;
+    border-radius: 80px;
+    background: black;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* Media Query for Screen Width <= 1024px */
+@media (max-width: 1024px) {
+    .newsletter {
+        width: 80%; /* Reduce width for tablets and smaller screens */
+        padding: 0 50px; /* Reduce padding */
+        height: auto; /* Allow height to adjust */
+    }
+
+    .newsletter h1 {
+        font-size: 45px; /* Smaller heading size */
+    }
+
+    .newsletter p {
+        font-size: 18px; /* Smaller paragraph font size */
+    }
+
+    .newsletter div {
+        width: 100%; /* Full width for the input field and button */
+        justify-content: center; /* Center the input and button */
+        padding: 0 20px; /* Add padding for better spacing */
+    }
+
+    .newsletter input {
+        width: 70%; /* Adjust input width */
+    }
+
+    .newsletter div button {
+        width: 150px; /* Adjust button width */
+        height: 60px; /* Adjust button height */
+        font-size: 14px; /* Adjust font size */
+    }
+}
+
+/* Media Query for Screen Width <= 768px */
+@media (max-width: 768px) {
+    .newsletter {
+        width: 90%; /* Further reduce width */
+        padding: 0 30px; /* Further reduce padding */
+    }
+
+    .newsletter h1 {
+        font-size: 38px; /* Smaller heading size */
+    }
+
+    .newsletter p {
+        font-size: 16px; /* Further reduce paragraph font size */
+    }
+
+    .newsletter div {
+        flex-direction: column; /* Stack the input and button vertically */
+        justify-content: center; /* Center the content */
+        width: 100%;
+        padding: 0;
+    }
+
+    .newsletter input {
+        width: 80%; /* Increase input width */
+        margin-left: 0;
+        margin-bottom: 10px; /* Add space below the input field */
+    }
+
+    .newsletter div button {
+        width: 80%; /* Make button the same width as the input field */
+        font-size: 16px; /* Adjust font size */
+    }
+}
+
+/* Media Query for Screen Width <= 460px */
+@media (max-width: 460px) {
+    .newsletter {
+        width: 100%; /* Full width */
+        padding: 0 20px; /* Reduce padding */
+        height: auto; /* Allow height to adjust */
+    }
+
+    .newsletter h1 {
+        font-size: 30px; /* Smallest heading size */
+    }
+
+    .newsletter p {
+        font-size: 14px; /* Smallest paragraph font size */
+    }
+
+    .newsletter div {
+        flex-direction: column; /* Stack the input and button vertically */
+        justify-content: center; /* Center the content */
+        width: 100%;
+    }
+
+    .newsletter input {
+        width: 100%; /* Full width for input field */
+        margin-left: 0;
+        margin-bottom: 10px; /* Add space below the input field */
+    }
+
+    .newsletter div button {
+        width: 100%; /* Full width for button */
+        font-size: 14px; /* Smaller button font size */
+    }
+}

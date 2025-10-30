@@ -1,0 +1,76 @@
+/* Base Styles */
+.relatedproducts {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    height: auto; 
+}
+
+.relatedproducts h1 {
+    color: #171717;
+    font-size: 50px;
+    font-weight: 600;
+}
+
+.relatedproducts hr {
+    width: 200px;
+    height: 6px;
+    border-radius: 10px;
+    background: #252525;
+}
+
+.relatedproducts-item {
+    margin-top: 50px;
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+    justify-content: center; 
+}
+
+/* Media Query for Screen Width <= 1024px */
+@media (max-width: 1024px) {
+    .relatedproducts h1 {
+        font-size: 40px; /* Reduce heading size */
+    }
+
+    .relatedproducts hr {
+        width: 180px; /* Adjust hr width */
+    }
+
+    .relatedproducts-item {
+        gap: 20px; /* Reduce gap between items */
+    }
+}
+
+/* Media Query for Screen Width <= 768px */
+@media (max-width: 768px) {
+    .relatedproducts h1 {
+        font-size: 35px; /* Smaller heading size */
+    }
+
+    .relatedproducts hr {
+        width: 150px; /* Adjust hr width */
+    }
+
+    .relatedproducts-item {
+        flex-wrap: wrap; /* Wrap items on smaller screens */
+        gap: 15px;
+    }
+}
+
+/* Media Query for Screen Width <= 460px */
+@media (max-width: 460px) {
+    .relatedproducts h1 {
+        font-size: 28px; /* Smaller heading for mobile */
+    }
+
+    .relatedproducts hr {
+        width: 120px; /* Narrow hr */
+    }
+
+    .relatedproducts-item {
+        flex-direction: column; /* Stack items vertically */
+        gap: 10px; /* Reduce gap */
+    }
+}

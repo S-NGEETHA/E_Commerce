@@ -1,0 +1,77 @@
+/* Base Styles (For Larger Screens) */
+.new-collections {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 100px;
+}
+
+.new-collections h1 {
+    color: #171717;
+    font-size: 50px;
+    font-weight: 600;
+}
+
+.new-collections hr {
+    width: 200px;
+    height: 6px;
+    border-radius: 10px;
+    background: #252525;
+}
+
+.collections {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr; /* Four columns for large screens */
+    margin-top: 50px;
+    gap: 30px;
+}
+
+/* Media Query for Screen Width <= 1024px */
+@media (max-width: 1024px) {
+    .new-collections h1 {
+        font-size: 40px; /* Adjust heading size */
+    }
+
+    .new-collections hr {
+        width: 150px; /* Adjust underline width */
+    }
+
+    .collections {
+        grid-template-columns: 1fr 1fr 1fr; /* Three columns */
+        gap: 25px; /* Slightly smaller gap */
+    }
+}
+
+/* Media Query for Screen Width <= 768px */
+@media (max-width: 768px) {
+    .new-collections h1 {
+        font-size: 36px; /* Smaller heading size */
+    }
+
+    .new-collections hr {
+        width: 120px; /* Reduce underline width */
+    }
+
+    .collections {
+        grid-template-columns: 1fr 1fr; /* Two columns */
+        gap: 20px; /* Further reduce gap */
+    }
+}
+
+/* Media Query for Screen Width <= 460px */
+@media (max-width: 460px) {
+    .new-collections h1 {
+        font-size: 28px; /* Smallest heading size */
+    }
+
+    .new-collections hr {
+        width: 100px; /* Narrow underline */
+    }
+
+    .collections {
+        grid-template-columns: 1fr; /* Single column */
+        gap: 15px; /* Minimal gap */
+    }
+}
